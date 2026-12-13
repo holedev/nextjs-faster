@@ -10,3 +10,6 @@ allowBuilds:
   tree-sitter: true
   tree-sitter-json: true
   unrs-resolver: true
+overrides:
+  # @prisma/config 7.10.1 (latest) pins effect 3.20.0; 3.22.1 fixes a ReDoS in Schema.TemplateLiteral.
+  'effect@<3.22.1': ^3.22.1
